@@ -1,0 +1,27 @@
+[
+{
+  "directory": "/home/wzh/Desktop/Project/Chat/build/src/server",
+  "command": "/usr/bin/g++  -I/home/wzh/Desktop/Project/Chat/include -I/home/wzh/Desktop/Project/Chat/include/server -I/home/wzh/Desktop/Project/Chat/include/server/db  -g -O2 -g -o CMakeFiles/ChatServer.dir/chatservice.cpp.o -c /home/wzh/Desktop/Project/Chat/src/server/chatservice.cpp",
+  "file": "/home/wzh/Desktop/Project/Chat/src/server/chatservice.cpp"
+},
+{
+  "directory": "/home/wzh/Desktop/Project/Chat/build/src/server",
+  "command": "/usr/bin/g++  -I/home/wzh/Desktop/Project/Chat/include -I/home/wzh/Desktop/Project/Chat/include/server -I/home/wzh/Desktop/Project/Chat/include/server/db  -g -O2 -g -o CMakeFiles/ChatServer.dir/main.cpp.o -c /home/wzh/Desktop/Project/Chat/src/server/main.cpp",
+  "file": "/home/wzh/Desktop/Project/Chat/src/server/main.cpp"
+},
+{
+  "directory": "/home/wzh/Desktop/Project/Chat/build/src/server",
+  "command": "/usr/bin/g++  -I/home/wzh/Desktop/Project/Chat/include -I/home/wzh/Desktop/Project/Chat/include/server -I/home/wzh/Desktop/Project/Chat/include/server/db  -g -O2 -g -o CMakeFiles/ChatServer.dir/server.cpp.o -c /home/wzh/Desktop/Project/Chat/src/server/server.cpp",
+  "file": "/home/wzh/Desktop/Project/Chat/src/server/server.cpp"
+},
+{
+  "directory": "/home/wzh/Desktop/Project/Chat/build/src/server",
+  "command": "/usr/bin/g++  -I/home/wzh/Desktop/Project/Chat/include -I/home/wzh/Desktop/Project/Chat/include/server -I/home/wzh/Desktop/Project/Chat/include/server/db  -g -O2 -g -o CMakeFiles/ChatServer.dir/usermodel.cpp.o -c /home/wzh/Desktop/Project/Chat/src/server/usermodel.cpp",
+  "file": "/home/wzh/Desktop/Project/Chat/src/server/usermodel.cpp"
+},
+{
+  "directory": "/home/wzh/Desktop/Project/Chat/build/src/server",
+  "command": "/usr/bin/g++  -I/home/wzh/Desktop/Project/Chat/include -I/home/wzh/Desktop/Project/Chat/include/server -I/home/wzh/Desktop/Project/Chat/include/server/db  -g -O2 -g -o CMakeFiles/ChatServer.dir/db/mysql.cpp.o -c /home/wzh/Desktop/Project/Chat/src/server/db/mysql.cpp",
+  "file": "/home/wzh/Desktop/Project/Chat/src/server/db/mysql.cpp"
+}
+]

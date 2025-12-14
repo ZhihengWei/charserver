@@ -1,0 +1,7 @@
+/home/wzh/Desktop/Project/Chat/build/CMakeFiles/edit_cache.dir
+/home/wzh/Desktop/Project/Chat/build/CMakeFiles/rebuild_cache.dir
+/home/wzh/Desktop/Project/Chat/build/src/CMakeFiles/edit_cache.dir
+/home/wzh/Desktop/Project/Chat/build/src/CMakeFiles/rebuild_cache.dir
+/home/wzh/Desktop/Project/Chat/build/src/server/CMakeFiles/ChatServer.dir
+/home/wzh/Desktop/Project/Chat/build/src/server/CMakeFiles/edit_cache.dir
+/home/wzh/Desktop/Project/Chat/build/src/server/CMakeFiles/rebuild_cache.dir
